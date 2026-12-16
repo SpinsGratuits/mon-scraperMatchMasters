@@ -1,5 +1,23 @@
 [
     {
+        "date_scraping": "16/12/2026 @ 16:04",
+        "date_scraping1": "16/12/2026 @ 16:04",
+        "date": "16/12/2026",
+        "heure": "16:04",
+        "recompense": "Boosters gratuits",
+        "lienurl": "https://launch.matchmasters.com/l/p/YKmB1570euk",
+        "badge": "NEW"
+    },
+    {
+        "date_scraping": "16/12/2026 @ 16:04",
+        "date_scraping1": "16/12/2026 @ 16:04",
+        "date": "16/12/2026",
+        "heure": "16:04",
+        "recompense": "Boosters gratuits",
+        "lienurl": "https://launch.matchmasters.com/l/p/ATpISu2b388",
+        "badge": "NEW"
+    },
+    {
         "date_scraping": "16/12/2026 @ 14:04",
         "date_scraping1": "16/12/2026 @ 14:04",
         "date": "16/12/2026",
@@ -15,7 +33,7 @@
         "heure": "10:04",
         "recompense": "Boosters gratuits",
         "lienurl": "https://launch.matchmasters.com/l/p/bmQyu0h2xvo",
-        "badge": "NEW"
+        "badge": ""
     },
     {
         "date_scraping": "15/12/2026 @ 15:04",
