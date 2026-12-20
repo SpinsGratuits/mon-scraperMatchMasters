@@ -6,7 +6,7 @@
         "heure": "18:04",
         "recompense": "Boosters gratuits",
         "lienurl": "https://launch.matchmasters.com/l/p/5gXubgDnZQA",
-        "badge": "NEW"
+        "badge": ""
     },
     {
         "date_scraping": "19/12/2026 @ 18:04",
@@ -15,7 +15,7 @@
         "heure": "18:04",
         "recompense": "Boosters gratuits",
         "lienurl": "https://launch.matchmasters.com/l/p/Dailygiftsmessenger",
-        "badge": "NEW"
+        "badge": ""
     },
     {
         "date_scraping": "19/12/2026 @ 05:04",
@@ -114,33 +114,6 @@
         "heure": "10:04",
         "recompense": "Boosters gratuits",
         "lienurl": "https://launch.matchmasters.com/l/p/bmQyu0h2xvo",
-        "badge": ""
-    },
-    {
-        "date_scraping": "15/12/2026 @ 15:04",
-        "date_scraping1": "15/12/2026 @ 15:04",
-        "date": "15/12/2026",
-        "heure": "15:04",
-        "recompense": "Boosters gratuits",
-        "lienurl": "https://launch.matchmasters.com/l/p/7FK8xcb81S8",
-        "badge": ""
-    },
-    {
-        "date_scraping": "15/12/2026 @ 15:04",
-        "date_scraping1": "15/12/2026 @ 15:04",
-        "date": "15/12/2026",
-        "heure": "15:04",
-        "recompense": "Boosters gratuits",
-        "lienurl": "https://launch.matchmasters.com/l/p/gYIskiLxvME",
-        "badge": ""
-    },
-    {
-        "date_scraping": "15/12/2026 @ 12:04",
-        "date_scraping1": "15/12/2026 @ 12:04",
-        "date": "15/12/2026",
-        "heure": "12:04",
-        "recompense": "Boosters gratuits",
-        "lienurl": "https://launch.matchmasters.com/l/p/2Gs1G9s6-vw",
         "badge": ""
     }
 ]
